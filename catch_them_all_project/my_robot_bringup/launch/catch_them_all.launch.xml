@@ -1,0 +1,5 @@
+<launch> 
+    <node pkg="my_py_pkg" exec="turtle_control" name="control"/> 
+    <node pkg="my_py_pkg" exec="turtle_spawner" name="spawn"/>
+    <node pkg="turtlesim" exec="turtlesim_node" name="turtle_panel"/>
+</launch>
