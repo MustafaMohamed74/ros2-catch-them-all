@@ -1,0 +1,9 @@
+<launch> 
+    <node pkg="my_py_pkg" exec="number_publisher_with_parameter" name="number_publisher_parameter"> <!--  basic launch file  -->
+        <!-- <remap from="number_publisher_parameter" to= "first_number_publisher"/>  -->
+        <!-- <param name="number_parameter" value="5"/> -->
+    <!-- </node> -->
+        <param from="$(find-pkg-share my_robot_bringup)/config/num_pub_param.yaml"/>    </node>
+    <node pkg="my_py_pkg" exec="number_counter" name="number_counter"/>
+
+</launch>
