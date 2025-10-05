@@ -1,4 +1,0 @@
-/number_publisher_parameter:
-  ros__parameters:
-    number_parameter: 5
-      

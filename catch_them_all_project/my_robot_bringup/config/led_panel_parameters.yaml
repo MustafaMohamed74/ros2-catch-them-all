@@ -1,6 +1,0 @@
-/Led_panel:
-  ros__parameters:
-    led_panel_state: 
-      - true 
-      - true 
-      - true 
